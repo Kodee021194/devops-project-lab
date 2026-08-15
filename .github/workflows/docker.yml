@@ -14,4 +14,4 @@ steps:
   uses: actions/checkout@v4
 
 -name: Build Docker image
-   run: docker build -t devops-project-app  .
+   run: docker build -t devops-project-lab-app  .
