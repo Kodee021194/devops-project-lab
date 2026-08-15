@@ -3,15 +3,15 @@ name: Doker Build
 on:
  push:
    branches:
-- master
+      - master
 
 jobs:
-build:
-runs-on: ubuntu-latest
+  build:
+    runs-on: ubuntu-latest
 
 steps:
 - name: Checkout code
-uses: actions/checkout@v4
+  uses: actions/checkout@v4
 
 -name: Build Docker image
-run: docker build -t devops-project-app  .
+   run: docker build -t devops-project-app  .
