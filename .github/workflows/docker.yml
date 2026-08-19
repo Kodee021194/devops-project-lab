@@ -1,24 +1,25 @@
-name : Docker Build
+name: Docker Build
 
 on:
   push:
     branches:
-       - master
+      - master
+
 jobs:
-    build:
-      run-on: ubuntu-latest
+  build:
+    runs-on: ubuntu-latest
+
     steps:
-       - name: Checkout code
-        uses: action/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-       - name: set-up docker buildx
-         uses: docker/setup-buildx-action@v3
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
 
-       - name: Build docker image
-         usues: docker/build-push-action@v6
-        
+      - name: Build Docker image
+        uses: docker/build-push-action@v6
         with:
-           context: ./app
-           push: false
-           tags: devops-project-app:latest
-
+          context: ./app
+          push: false
+          tags: devops-project-app:latest
+        
