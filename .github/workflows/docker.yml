@@ -21,3 +21,4 @@ jobs:
            context: ./app
            push: false
            tags: devops-project-app:latest
+
